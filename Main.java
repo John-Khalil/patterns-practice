@@ -4,6 +4,7 @@ import notifications.SMSNotificationFactory;
 import singleton.DatabaseConnection;
 import builders.Computer;
 import adapter.*;
+import decorator.*;
 
 
 public class Main {
@@ -39,9 +40,27 @@ public class Main {
         // pc.displaySpecs();
 
         //^ adapter
-        PaymentProcessor processor=new PayPalAdapter(new PayPal());
+        // PaymentProcessor processor=new PayPalAdapter(new PayPal());
 
-        processor.pay(500);
+        // processor.pay(500);
+
+        //^ decorator 
+        // Coffee coffee = new SimpleCoffee();
+
+        // System.out.println(coffee.getDescription());
+        // System.out.println(coffee.getCost());
+
+        // // Add milk
+        // coffee = new MilkDecorator(coffee);
+
+        // // Add caramel
+        // coffee = new CaramelDecorator(coffee);
+
+        // System.out.println(coffee.getDescription());
+        // System.out.println(coffee.getCost());
+
+        //^ Facade
+        
 
 
     }
