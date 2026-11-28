@@ -5,6 +5,8 @@ import singleton.DatabaseConnection;
 import builders.Computer;
 import adapter.*;
 import decorator.*;
+import facade.OrderFacade;
+import Strategy.*;
 
 
 public class Main {
@@ -60,6 +62,34 @@ public class Main {
         // System.out.println(coffee.getCost());
 
         //^ Facade
+        // OrderFacade order = new OrderFacade();
+
+        // order.placeOrder("Laptop", 1200);
+
+        //^Strategy
+        ShoppingCart cart = new ShoppingCart();
+
+        // Pay using credit card
+        cart.setPaymentStrategy(
+            new CreditCardStrategy()
+        );
+
+        cart.checkout(150);
+
+        // Switch to PayPal
+        cart.setPaymentStrategy(
+            new PayPalStrategy()
+        );
+
+        cart.checkout(250);
+
+        // Switch to cash
+        cart.setPaymentStrategy(
+            new CashStrategy()
+        );
+
+        cart.checkout(100);
+
         
 
 
