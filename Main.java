@@ -6,7 +6,10 @@ import builders.Computer;
 import adapter.*;
 import decorator.*;
 import facade.OrderFacade;
+import Observer.Subscriber;
+import Observer.YouTubeChannel;
 import Strategy.*;
+import Observer.*;
 
 
 public class Main {
@@ -67,29 +70,51 @@ public class Main {
         // order.placeOrder("Laptop", 1200);
 
         //^Strategy
-        ShoppingCart cart = new ShoppingCart();
+        // ShoppingCart cart = new ShoppingCart();
 
-        // Pay using credit card
-        cart.setPaymentStrategy(
-            new CreditCardStrategy()
-        );
+        // // Pay using credit card
+        // cart.setPaymentStrategy(
+        //     new CreditCardStrategy()
+        // );
 
-        cart.checkout(150);
+        // cart.checkout(150);
 
-        // Switch to PayPal
-        cart.setPaymentStrategy(
-            new PayPalStrategy()
-        );
+        // // Switch to PayPal
+        // cart.setPaymentStrategy(
+        //     new PayPalStrategy()
+        // );
 
-        cart.checkout(250);
+        // cart.checkout(250);
 
-        // Switch to cash
-        cart.setPaymentStrategy(
-            new CashStrategy()
-        );
+        // // Switch to cash
+        // cart.setPaymentStrategy(
+        //     new CashStrategy()
+        // );
 
-        cart.checkout(100);
+        // cart.checkout(100);
+        
+        //^ Observer
+        YouTubeChannel channel = new YouTubeChannel();
 
+        Observer john = new Subscriber("John");
+        Observer sarah = new Subscriber("Sarah");
+        Observer mike = new Subscriber("Mike");
+
+        // Subscribe
+        channel.subscribe(john);
+        channel.subscribe(sarah);
+        channel.subscribe(mike);
+
+        // Upload a video
+        channel.uploadVideo("Observer Pattern in Java");
+
+        System.out.println("----------------");
+
+        // Unsubscribe Sarah
+        channel.unsubscribe(sarah);
+
+        // Upload another video
+        channel.uploadVideo("Strategy Pattern in Java");
         
 
 
