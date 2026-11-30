@@ -94,27 +94,30 @@ public class Main {
         // cart.checkout(100);
         
         //^ Observer
-        YouTubeChannel channel = new YouTubeChannel();
+        // YouTubeChannel channel = new YouTubeChannel();
 
-        Observer john = new Subscriber("John");
-        Observer sarah = new Subscriber("Sarah");
-        Observer mike = new Subscriber("Mike");
+        // Observer john = new Subscriber("John");
+        // Observer sarah = new Subscriber("Sarah");
+        // Observer mike = new Subscriber("Mike");
 
-        // Subscribe
-        channel.subscribe(john);
-        channel.subscribe(sarah);
-        channel.subscribe(mike);
+        // // Subscribe
+        // channel.subscribe(john);
+        // channel.subscribe(sarah);
+        // channel.subscribe(mike);
 
-        // Upload a video
-        channel.uploadVideo("Observer Pattern in Java");
+        // // Upload a video
+        // channel.uploadVideo("Observer Pattern in Java");
 
-        System.out.println("----------------");
+        // System.out.println("----------------");
 
-        // Unsubscribe Sarah
-        channel.unsubscribe(sarah);
+        // // Unsubscribe Sarah
+        // channel.unsubscribe(sarah);
 
-        // Upload another video
-        channel.uploadVideo("Strategy Pattern in Java");
+        // // Upload another video
+        // channel.uploadVideo("Strategy Pattern in Java");
+
+        int arr[]={1,2,3};
+        
         
 
 
